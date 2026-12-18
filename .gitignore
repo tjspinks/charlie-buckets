@@ -1,0 +1,20 @@
+# Generated Python files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+# Runtime state must never be committed to this source repository
+vault/
+work-vault/
+tickets/
+sessions/
+backups/
+*.jsonl
+*.log
+.pending.json
+.lock
+.write-*
+.env
+.env.*
+*.pem
+*.key
